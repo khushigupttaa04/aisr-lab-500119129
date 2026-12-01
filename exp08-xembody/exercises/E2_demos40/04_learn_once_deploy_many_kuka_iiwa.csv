@@ -1,0 +1,13 @@
+robot,policy,trained_on,n,success_rate,mean_steps,median_error_cm
+kuka_iiwa,expert,kuka_iiwa,20,1.0,50.5,0.1595903597840715
+kuka_iiwa,BC-agnostic,kuka_iiwa,20,1.0,51.7,0.2489487638536615
+kuka_iiwa,BC-proprio,kuka_iiwa,20,1.0,52.3,0.22737839535997253
+franka_panda,expert,kuka_iiwa,20,1.0,46.7,0.1225547540954418
+franka_panda,BC-agnostic,kuka_iiwa,20,1.0,50.7,0.7201924261873262
+franka_panda,BC-proprio,kuka_iiwa,20,0.0,nan,29.718583099726004
+xarm6,expert,kuka_iiwa,20,1.0,44.05,0.2904393711951059
+xarm6,BC-agnostic,kuka_iiwa,20,1.0,49.0,0.601534919480882
+xarm6,BC-proprio,kuka_iiwa,20,0.0,nan,32.305814409664016
+kuka_mini,expert,kuka_iiwa,20,0.5,44.5,1.4514878083267537
+kuka_mini,BC-agnostic,kuka_iiwa,20,0.55,50.36363636363637,1.3639308585048808
+kuka_mini,BC-proprio,kuka_iiwa,20,0.0,nan,32.305814409664016
