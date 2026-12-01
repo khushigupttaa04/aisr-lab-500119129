@@ -4,10 +4,9 @@ CSAI4014 Algorithms for Intelligent Systems and Robotics, Laboratory (Experiment
 
 | | |
 |---|---|
-| Name | _your name_ |
+| Name | _Khushi Gupta_ |
 | SAP ID | 500119129 |
-| Batch | _your batch_ |
-| Partner(s) | _name (SAP ID)_ |
+| Batch | _2 AIML_ |
 | Course teacher | Dr. Resham Raj Shivwanshi |
 
 ## Layout
